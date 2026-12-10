@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://mechaniccrack.github.io/the-witcher-3-save-editor/sitemap.xml
